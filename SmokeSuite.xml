@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+	<groups>
+		<run>
+			<exclude name="SmokeSuite"></exclude>
+		</run>
+	</groups>
+	<test thread-count="5" name="Test">
+		<classes>
+			<class name="practice.TestNG.Groups" />
+		</classes>
+	</test> <!-- Test -->
+</suite> <!-- Suite -->

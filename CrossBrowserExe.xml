@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite" thread-count="5" parallel="tests">
+	<test thread-count="1" name="Test-Runner-FireFox">
+		<parameter name="browser" value="FireFox"></parameter>
+		<classes>
+			<class name="practice.TestNG.DistributedExe" />
+		</classes>
+	</test> <!-- Test -->
+	<test thread-count="1" name="Test-Runner-Edge">
+		<parameter name="browser" value="Edge"></parameter>
+		<classes>
+			<class name="practice.TestNG.DistributedExe" />
+		</classes>
+	</test> <!-- Test -->
+	<test thread-count="1" name="Test-Runner-Chrome">
+		<parameter name="browser" value="ChromePrivate"></parameter>
+		<classes>
+			<class name="practice.TestNG.DistributedExe" />
+		</classes>
+	</test> <!-- Test -->
+</suite> <!-- Suite -->
