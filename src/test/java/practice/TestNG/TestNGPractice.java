@@ -15,4 +15,10 @@ public class TestNGPractice {
 		System.out.println("=========HI TWICE========");
 
 	}
+	
+	@Test
+	public void sampleTest3() {
+		System.out.println("=========HI THRICE========");
+
+	}
 }
