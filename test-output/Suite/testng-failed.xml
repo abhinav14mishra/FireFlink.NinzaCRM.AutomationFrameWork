@@ -8,12 +8,23 @@
           <include name="beforeMethodConfig"/>
           <include name="afterClassConfig"/>
           <include name="afterMethodConfig"/>
-          <include name="afterSuiteConfig"/>
           <include name="beforeSuiteConfig"/>
+          <include name="afterSuiteConfig"/>
           <include name="createLeadTest"/>
           <include name="beforeClassConfig"/>
         </methods>
       </class> <!-- practice.TestNG.CreateLeadTest -->
+      <class name="practice.TestNG.CreateCampaignTest">
+        <methods>
+          <include name="beforeMethodConfig"/>
+          <include name="afterClassConfig"/>
+          <include name="afterMethodConfig"/>
+          <include name="createCampaignTest"/>
+          <include name="beforeSuiteConfig"/>
+          <include name="afterSuiteConfig"/>
+          <include name="beforeClassConfig"/>
+        </methods>
+      </class> <!-- practice.TestNG.CreateCampaignTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->
