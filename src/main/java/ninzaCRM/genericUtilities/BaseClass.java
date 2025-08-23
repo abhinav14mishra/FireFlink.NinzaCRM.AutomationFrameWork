@@ -82,11 +82,16 @@ public class BaseClass {
 	}
 
 	@AfterMethod(alwaysRun = true)
-	public void afterMethodConfig() throws InterruptedException {
-		DashboardPage dP = new DashboardPage(driver);
-		dP.logoutOfApp();
-		System.out.println("==========LogOut Successfully==========");
+	public void afterMethodConfig() {
+	    try {
+	        DashboardPage dP = new DashboardPage(driver);
+	        dP.logoutOfApp();
+	        System.out.println("==========LogOut Successfully==========");
+	    } catch (Exception e) {
+	        System.out.println("==========Logout skipped due to error: " + e.getMessage() + " ==========");
+	    }
 	}
+
 
 	@AfterClass(alwaysRun = true)
 	public void afterClassConfig() {
