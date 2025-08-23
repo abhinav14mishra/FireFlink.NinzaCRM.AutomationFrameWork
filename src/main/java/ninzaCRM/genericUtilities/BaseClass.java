@@ -90,7 +90,7 @@ public class BaseClass {
 
 	@AfterClass(alwaysRun = true)
 	public void afterClassConfig() {
-		driver.quit();
+//		driver.quit();
 		System.out.println("==========Browser Closed==========");
 	}
 

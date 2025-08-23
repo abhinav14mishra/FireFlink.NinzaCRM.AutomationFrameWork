@@ -7,7 +7,7 @@
       <class name="practice.TestNG.CreateLeadTest"/>
       <class name="practice.TestNG.CreateCampaignTest"/>
       <class name="practice.TestNG.LoginTest"/>
-      <class name="practice.TestNG.TestNGPractice"/>
+      <class name="practice.TestNG.TestNGPractice"/>    
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
